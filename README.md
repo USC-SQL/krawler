@@ -243,6 +243,7 @@ Typical keyboard actions include navigation keys such as `Tab` and `Shift+Tab`, 
 
 If you use Krawler in research, please cite the corresponding Keyboard Krawler publication.
 
+```text
 @InProceedings{chaniotaki26icsme,
   Title                    = {{Assessing the User Interaction Cost of Keyboard Navigation in Web Applications}},
   Author                   = {Christina Z. Chaniotaki and Paul T. Chiou and William G.J. Halfond},
@@ -252,5 +253,6 @@ If you use Krawler in research, please cite the corresponding Keyboard Krawler p
   Acceptancerate           = {26.5\% (51/192)},
   Keywords                 = {keyboard navigation, user experience, empirical study, keyboard accessibility, web accessibility, interaction cost},
   Pubtype                  = {Conference},
-  Doi = {10.1109/icsme67971.2026.00017}
+  Doi                      = {10.1109/icsme67971.2026.00017}
 }
+```
